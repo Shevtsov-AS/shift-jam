@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c1l6mg8u414tq"]
+
+[ext_resource type="Script" uid="uid://dtc0jbymjqfo2" path="res://scripts/shift_worlds.gd" id="1_pol2k"]
+[ext_resource type="PackedScene" uid="uid://ctn2iw0aya88b" path="res://player.tscn" id="2_ou20f"]
+[ext_resource type="PackedScene" uid="uid://cfh6wy6nifw5e" path="res://scenes/testing/test/modern.tscn" id="3_8dxk4"]
+[ext_resource type="PackedScene" uid="uid://c7hwywqh5gne7" path="res://scenes/testing/test/retro.tscn" id="4_6k1rr"]
+
+[node name="Test2" type="Node2D" unique_id=435279264]
+script = ExtResource("1_pol2k")
+
+[node name="Retro" parent="." unique_id=1864382191 instance=ExtResource("4_6k1rr")]
+visible = false
+
+[node name="Modern" parent="." unique_id=1730955264 instance=ExtResource("3_8dxk4")]
+
+[node name="Player" parent="." unique_id=324191665 instance=ExtResource("2_ou20f")]
+position = Vector2(-346, 184)
