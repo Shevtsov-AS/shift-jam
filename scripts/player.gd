@@ -6,6 +6,11 @@ extends CharacterBody2D
 
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
+@onready var start_position: Vector2 = global_position
+@onready var world_manager = get_tree().get_first_node_in_group("world_manager")
+@onready var start_world = world_manager.in_modern
+
+
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity.y += gravity * delta
@@ -29,3 +34,19 @@ func _physics_process(delta: float) -> void:
 		sprite.play("run")
 	else:
 		sprite.play("idle")
+	
+	
+	if global_position.y > 1000:
+		respawn()
+
+
+
+func respawn():
+	global_position = start_position
+	velocity = Vector2.ZERO
+	world_manager.in_modern = start_world
+	world_manager.update_worlds()
+
+
+func can_shift():
+	return not test_move(global_transform, Vector2.ZERO)

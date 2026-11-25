@@ -16,111 +16,164 @@ offset_bottom = 235.0
 
 [node name="Testblock" parent="." unique_id=2016405940 instance=ExtResource("1_bi63j")]
 position = Vector2(-403, 195)
+collision_layer = 4
 
 [node name="Testblock18" parent="." unique_id=1785214517 instance=ExtResource("1_bi63j")]
 position = Vector2(134, 194)
+collision_layer = 4
 
 [node name="Testblock2" parent="." unique_id=735164663 instance=ExtResource("1_bi63j")]
 position = Vector2(-362, 195)
+collision_layer = 4
 
 [node name="Testblock3" parent="." unique_id=357385387 instance=ExtResource("1_bi63j")]
 position = Vector2(175, 194)
+collision_layer = 4
 
 [node name="Testblock7" parent="." unique_id=1168755182 instance=ExtResource("1_bi63j")]
 position = Vector2(216, 194)
+collision_layer = 4
 
 [node name="Testblock8" parent="." unique_id=101068754 instance=ExtResource("1_bi63j")]
 position = Vector2(-321, 195)
+collision_layer = 4
 
 [node name="Testblock9" parent="." unique_id=119346354 instance=ExtResource("1_bi63j")]
 position = Vector2(-279, 195)
+collision_layer = 4
 
 [node name="Testblock10" parent="." unique_id=1748574099 instance=ExtResource("1_bi63j")]
 position = Vector2(-238, 195)
+collision_layer = 4
 
 [node name="Testblock11" parent="." unique_id=1941637405 instance=ExtResource("1_bi63j")]
 position = Vector2(-196, 195)
+collision_layer = 4
 
 [node name="Testblock12" parent="." unique_id=1413329496 instance=ExtResource("1_bi63j")]
 position = Vector2(-154, 195)
+collision_layer = 4
 
 [node name="Testblock13" parent="." unique_id=1581810865 instance=ExtResource("1_bi63j")]
 position = Vector2(-114, 195)
+collision_layer = 4
 
 [node name="Testblock14" parent="." unique_id=1098007878 instance=ExtResource("1_bi63j")]
 position = Vector2(-72, 195)
+collision_layer = 4
 
 [node name="Testblock15" parent="." unique_id=1565522725 instance=ExtResource("1_bi63j")]
 position = Vector2(-31, 194)
+collision_layer = 4
 
 [node name="Testblock16" parent="." unique_id=292197096 instance=ExtResource("1_bi63j")]
 position = Vector2(91, 191)
+collision_layer = 4
 
 [node name="Testblock17" parent="." unique_id=12079013 instance=ExtResource("1_bi63j")]
 position = Vector2(10, 193)
+collision_layer = 4
 
 [node name="Testblock4" parent="." unique_id=673892739 instance=ExtResource("1_bi63j")]
 position = Vector2(52, 192)
+collision_layer = 4
 
 [node name="Testblock5" parent="." unique_id=408750166 instance=ExtResource("1_bi63j")]
 position = Vector2(258, 196)
+collision_layer = 4
 
 [node name="Testblock6" parent="." unique_id=776738124 instance=ExtResource("1_bi63j")]
 position = Vector2(301, 199)
+collision_layer = 4
 
 [node name="Testblock19" parent="." unique_id=1283153928 instance=ExtResource("1_bi63j")]
 position = Vector2(343, 200)
+collision_layer = 4
 
 [node name="Testblock20" parent="." unique_id=1807262725 instance=ExtResource("1_bi63j")]
 position = Vector2(357, 166)
+collision_layer = 4
 
 [node name="Testblock21" parent="." unique_id=691764750 instance=ExtResource("1_bi63j")]
 position = Vector2(357, 121)
+collision_layer = 4
 
 [node name="Testblock22" parent="." unique_id=1724793014 instance=ExtResource("1_bi63j")]
 position = Vector2(359, 80)
+collision_layer = 4
 
 [node name="Testblock23" parent="." unique_id=1641507782 instance=ExtResource("1_bi63j")]
 position = Vector2(359, 38)
+collision_layer = 4
 
 [node name="Testblock24" parent="." unique_id=1837687059 instance=ExtResource("1_bi63j")]
 position = Vector2(361, 1)
+collision_layer = 4
 
 [node name="Testblock25" parent="." unique_id=816668474 instance=ExtResource("1_bi63j")]
 position = Vector2(359, -38)
+collision_layer = 4
 
 [node name="Testblock26" parent="." unique_id=1826422118 instance=ExtResource("1_bi63j")]
 position = Vector2(361, -78)
+collision_layer = 4
 
 [node name="Testblock27" parent="." unique_id=61406715 instance=ExtResource("1_bi63j")]
 position = Vector2(-401, 152)
+collision_layer = 4
 
 [node name="Testblock28" parent="." unique_id=292661291 instance=ExtResource("1_bi63j")]
 position = Vector2(-403, 111)
+collision_layer = 4
 
 [node name="Testblock29" parent="." unique_id=684007663 instance=ExtResource("1_bi63j")]
 position = Vector2(-400, 70)
+collision_layer = 4
 
 [node name="Testblock30" parent="." unique_id=2022360103 instance=ExtResource("1_bi63j")]
 position = Vector2(-401, 32)
+collision_layer = 4
 
 [node name="Testblock31" parent="." unique_id=634193167 instance=ExtResource("1_bi63j")]
 position = Vector2(-401, -10)
+collision_layer = 4
 
 [node name="Testblock32" parent="." unique_id=1846406217 instance=ExtResource("1_bi63j")]
 position = Vector2(-400, -46)
+collision_layer = 4
 
 [node name="Testblock33" parent="." unique_id=1759971064 instance=ExtResource("1_bi63j")]
 position = Vector2(-196, 154)
+collision_layer = 4
 
 [node name="Testblock34" parent="." unique_id=973089270 instance=ExtResource("1_bi63j")]
 position = Vector2(-107, 151)
+collision_layer = 4
 
 [node name="Testblock35" parent="." unique_id=421101749 instance=ExtResource("1_bi63j")]
 position = Vector2(-107, 110)
+collision_layer = 4
 
 [node name="Testblock36" parent="." unique_id=1065028243 instance=ExtResource("1_bi63j")]
 position = Vector2(3, 58)
+collision_layer = 4
 
 [node name="Testblock37" parent="." unique_id=1110911311 instance=ExtResource("1_bi63j")]
 position = Vector2(43, 56)
+collision_layer = 4
+
+[node name="Testblock38" parent="." unique_id=1090481394 instance=ExtResource("1_bi63j")]
+position = Vector2(-38, 60)
+collision_layer = 4
+
+[node name="Testblock39" parent="." unique_id=1805201808 instance=ExtResource("1_bi63j")]
+position = Vector2(84, 55)
+collision_layer = 4
+
+[node name="Testblock40" parent="." unique_id=795785571 instance=ExtResource("1_bi63j")]
+position = Vector2(128, 53)
+collision_layer = 4
+
+[node name="Testblock41" parent="." unique_id=2144821039 instance=ExtResource("1_bi63j")]
+position = Vector2(171, 55)
+collision_layer = 4
