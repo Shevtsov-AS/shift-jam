@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://c0dhf8sy68jg3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xr5dp"]
+size = Vector2(148, 41)
+
+[sub_resource type="Animation" id="Animation_c1kxk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_k63f6"]
+resource_name = "move"
+length = 5.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5, 5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(200, 0), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0ltmk"]
+_data = {
+&"RESET": SubResource("Animation_c1kxk"),
+&"move": SubResource("Animation_k63f6")
+}
+
+[node name="Node2D" type="Node2D" unique_id=491609230]
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=187358176]
+
+[node name="ColorRect" type="ColorRect" parent="AnimatableBody2D" unique_id=246812507]
+offset_right = 148.0
+offset_bottom = 40.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1740322125]
+position = Vector2(74, 19.5)
+shape = SubResource("RectangleShape2D_xr5dp")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatableBody2D" unique_id=1892299113]
+libraries/ = SubResource("AnimationLibrary_0ltmk")
+autoplay = &"move"
