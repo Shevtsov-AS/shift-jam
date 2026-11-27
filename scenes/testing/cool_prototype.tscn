@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cvrvngq8dgyt5"]
+
+[ext_resource type="Script" uid="uid://dtc0jbymjqfo2" path="res://scripts/shift_worlds.gd" id="1_bdrc6"]
+[ext_resource type="TileSet" uid="uid://cyfdwyufnft3r" path="res://assets/tilesets/modern.tres" id="2_tcjhx"]
+[ext_resource type="TileSet" uid="uid://cf8kwhh5qs67e" path="res://assets/tilesets/retro.tres" id="3_l3m3i"]
+[ext_resource type="AudioStream" uid="uid://duujsshxjc5hd" path="res://assets/Audio/Chase_Modern.wav" id="4_isehd"]
+[ext_resource type="AudioStream" uid="uid://b82isup6d2b18" path="res://assets/Audio/Chase_Retro (1).wav" id="5_3l4g0"]
+[ext_resource type="PackedScene" uid="uid://ctn2iw0aya88b" path="res://player.tscn" id="6_npdw0"]
+
+[node name="Cool_Prototype" type="Node2D" unique_id=952771912]
+script = ExtResource("1_bdrc6")
+
+[node name="Modern" type="Node2D" parent="." unique_id=1044333961]
+
+[node name="Modern_background" type="TileMapLayer" parent="Modern" unique_id=457810464]
+tile_set = ExtResource("2_tcjhx")
+
+[node name="Modern_foreground" type="TileMapLayer" parent="Modern" unique_id=1703406571]
+tile_map_data = PackedByteArray(0, 0, 255, 255, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0)
+tile_set = ExtResource("2_tcjhx")
+
+[node name="Retro" type="Node2D" parent="." unique_id=1078141929]
+
+[node name="Retro_background" type="TileMapLayer" parent="Retro" unique_id=1013632997]
+tile_set = ExtResource("3_l3m3i")
+
+[node name="Retro_foreground" type="TileMapLayer" parent="Retro" unique_id=430916789]
+tile_set = ExtResource("3_l3m3i")
+
+[node name="ModernMusic" type="AudioStreamPlayer" parent="." unique_id=2068809389]
+stream = ExtResource("4_isehd")
+
+[node name="RetroMusic" type="AudioStreamPlayer" parent="." unique_id=570336441]
+stream = ExtResource("5_3l4g0")
+
+[node name="Player" parent="." unique_id=324191665 instance=ExtResource("6_npdw0")]
