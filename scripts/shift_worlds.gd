@@ -4,17 +4,18 @@ extends Node2D
 @onready var retro = $Retro
 @onready var modern_music = $ModernMusic
 @onready var retro_music = $RetroMusic
-#@onready var player = $Player.get_node("Player")
 
-
+@onready var player = get_tree().get_first_node_in_group("player")
 
 var in_modern = true
 var modern_time := 0.0
 var retro_time := 0.0
 
+
 func _ready():
 	update_worlds()
-	
+
+
 func _enter_tree():
 	add_to_group("world_manager")
 
@@ -24,9 +25,15 @@ func _input(event):
 		if event.keycode == KEY_SHIFT:
 			shift_world()
 
+
 func shift_world():
 	in_modern = !in_modern
 	update_worlds()
+
+	# Check if player is stuck after shifting
+	if player:
+		player.check_if_stuck()
+
 
 func update_worlds():
 	modern.visible = in_modern
@@ -34,7 +41,7 @@ func update_worlds():
 
 	modern.process_mode = Node.PROCESS_MODE_INHERIT if in_modern else Node.PROCESS_MODE_DISABLED
 	retro.process_mode = Node.PROCESS_MODE_DISABLED if in_modern else Node.PROCESS_MODE_INHERIT
-	
+
 	if in_modern:
 		retro_time = retro_music.get_playback_position()
 		retro_music.stop()
