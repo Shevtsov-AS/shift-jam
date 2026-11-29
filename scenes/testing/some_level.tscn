@@ -3,37 +3,43 @@
 [ext_resource type="PackedScene" uid="uid://6unx5q0h2n70" path="res://scenes/level_template.tscn" id="1_ptr1w"]
 [ext_resource type="PackedScene" uid="uid://dmispptnbmfsg" path="res://moving_platform_big.tscn" id="2_2tjvw"]
 [ext_resource type="PackedScene" uid="uid://rgrcfiiqdvgb" path="res://pressure_button.tscn" id="2_khwhi"]
-[ext_resource type="PackedScene" path="res://yolt_menu/pause_menu.tscn" id="2_rca7u"]
 [ext_resource type="PackedScene" uid="uid://b5mdx7f22tnoq" path="res://pushable_cube.tscn" id="3_m7k62"]
 [ext_resource type="PackedScene" uid="uid://c7r7lr7oinauf" path="res://pressure_door.tscn" id="5_4oo5p"]
 [ext_resource type="PackedScene" uid="uid://csmy7u67ybe1d" path="res://vent.tscn" id="6_eoqmm"]
 [ext_resource type="PackedScene" uid="uid://kqswqrtcq4ae" path="res://cog.tscn" id="7_5m65l"]
+[ext_resource type="PackedScene" uid="uid://drh0ag2iajvf4" path="res://conveyor_belt.tscn" id="8_rca7u"]
 
 [node name="Level" unique_id=2142106814 instance=ExtResource("1_ptr1w")]
 
-[node name="PauseMenu" parent="." index="0" unique_id=542403275 instance=ExtResource("2_rca7u")]
-
-[node name="Modern" parent="." index="1" unique_id=13546803]
-visible = true
-
-[node name="Modern_foreground" parent="Modern" index="1" unique_id=690106689]
+[node name="Modern_foreground" parent="Modern" parent_id_path=PackedInt32Array(13546803) index="1" unique_id=690106689]
 tile_map_data = PackedByteArray("AAD5//X/AAAEAAAAAAD6//X/AAAEAAAAAAD7//X/AAAEAAAAAAD8//X/AAAEAAAAAAD9//X/AAAEAAAAAAD+//X/AAAEAAAAAAD///X/AAAEAAAAAAAAAPX/AAAEAAAAAAABAPX/AAAEAAAAAAACAPX/AAAEAAAAAAADAPX/AAAEAAAAAAAEAPX/AAAEAAAAAAAFAPX/AAAEAAAAAAAGAPX/AAAEAAAAAAAHAPX/AAAEAAAAAAAIAPX/AAAEAAAAAAAJAPX/AAAEAAAAAAAKAPX/AAAEAAAAAAALAPX/AAAEAAAAAAAMAPX/AAAEAAAAAAANAPX/AAAEAAAAAAAPAPX/AAAEAAAAAAAQAPX/AAAEAAAAAAAOAPX/AAAEAAAAAAAQAPb/AAAEAAAAAAAQAPf/AAAEAAAAAAAQAPj/AAAEAAAAAAAQAPn/AAAEAAAAAAAQAPr/AAAEAAAAAAAQAPv/AAAEAAAAAAAQAPz/AAAEAAAAAAAQAP3/AAAEAAAAAAAQAP7/AAAEAAAAAAAQAP//AAAEAAAAAAAQAAAAAAAEAAAAAAAQAAEAAAAEAAAAAAAPAAEAAAAEAAAAAAAOAAEAAAAEAAAAAAANAAEAAAAEAAAAAAAMAAEAAAAEAAAAAAALAAEAAAAEAAAAAAAKAAEAAAAEAAAAAAAJAAEAAAAEAAAAAAAIAAEAAAAEAAAAAAAHAAEAAAAEAAAAAAAGAAEAAAAEAAAAAAAFAAEAAAAEAAAAAAAEAAEAAAAEAAAAAAADAAEAAAAEAAAAAAACAAEAAAAEAAAAAAABAAEAAAAEAAAAAAAAAAEAAAAEAAAAAAD//wEAAAAEAAAAAAD+/wEAAAAEAAAAAAD9/wEAAAAEAAAAAAD8/wEAAAAEAAAAAAD7/wEAAAAEAAAAAAD5/wEAAAAEAAAAAAD6/wEAAAAEAAAAAAD5/wAAAAAEAAAAAAD5////AAAEAAAAAAD5//7/AAAEAAAAAAD5//3/AAAEAAAAAAD5//z/AAAEAAAAAAD5//v/AAAEAAAAAAD5//r/AAAEAAAAAAD5//n/AAAEAAAAAAD5//j/AAAEAAAAAAD5//f/AAAEAAAAAAD5//b/AAAEAAAAAAD6/wAAAAAAAAAAAAD7/wAAAAABAAAAAAD8/wAAAAACAAAAAAA=")
 
-[node name="vent" parent="." index="5" unique_id=1244062128 instance=ExtResource("6_eoqmm")]
+[node name="vent" parent="." index="4" unique_id=1244062128 instance=ExtResource("6_eoqmm")]
 position = Vector2(144, -16)
 
-[node name="cog" parent="." index="6" unique_id=1507974624 instance=ExtResource("7_5m65l")]
+[node name="cog" parent="." index="5" unique_id=1507974624 instance=ExtResource("7_5m65l")]
 position = Vector2(96, -32)
 
-[node name="Pressure_button" parent="." index="9" unique_id=685977144 instance=ExtResource("2_khwhi")]
+[node name="Pressure_button" parent="." index="8" unique_id=685977144 instance=ExtResource("2_khwhi")]
 position = Vector2(88, 24)
 
-[node name="pushable_cube" parent="." index="10" unique_id=796152493 instance=ExtResource("3_m7k62")]
-position = Vector2(72, 8)
+[node name="Pressure_button2" parent="." index="9" unique_id=1092760239 instance=ExtResource("2_khwhi")]
+position = Vector2(232, 22)
 
-[node name="moving_platform_big" parent="." index="11" unique_id=1639403594 instance=ExtResource("2_2tjvw")]
-position = Vector2(-47, 2)
-
-[node name="PressureDoor" parent="." index="12" unique_id=1973258822 node_paths=PackedStringArray("button") instance=ExtResource("5_4oo5p")]
+[node name="PressureDoor" parent="." index="10" unique_id=1973258822 node_paths=PackedStringArray("button") instance=ExtResource("5_4oo5p")]
 position = Vector2(208, 0)
 button = NodePath("../Pressure_button")
+
+[node name="pushable_cube" parent="." index="11" unique_id=796152493 instance=ExtResource("3_m7k62")]
+position = Vector2(114, -14)
+
+[node name="moving_platform_big" parent="." index="12" unique_id=1639403594 instance=ExtResource("2_2tjvw")]
+position = Vector2(-47, 2)
+move_distance = 100.0
+
+[node name="ConveyorBelt" parent="." index="14" unique_id=1214805380 instance=ExtResource("8_rca7u")]
+position = Vector2(123, 15)
+
+[node name="ConveyorBelt2" parent="." index="15" unique_id=935262575 node_paths=PackedStringArray("button") instance=ExtResource("8_rca7u")]
+position = Vector2(171, 15)
+button = NodePath("../Pressure_button2")
