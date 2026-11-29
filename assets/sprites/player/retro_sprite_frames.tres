@@ -1,0 +1,68 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bpqhm64qksqxq"]
+
+[ext_resource type="Texture2D" uid="uid://djslod6cof5ib" path="res://assets/sprites/player/retro_player_animations.png" id="1_licgj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r52hm"]
+atlas = ExtResource("1_licgj")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tqfjs"]
+atlas = ExtResource("1_licgj")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ys2j"]
+atlas = ExtResource("1_licgj")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rel1g"]
+atlas = ExtResource("1_licgj")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_emh0v"]
+atlas = ExtResource("1_licgj")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fmbyd"]
+atlas = ExtResource("1_licgj")
+region = Rect2(16, 16, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r52hm")
+}],
+"loop": 1,
+"name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tqfjs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ys2j")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rel1g")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_emh0v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fmbyd")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 2.0
+}]

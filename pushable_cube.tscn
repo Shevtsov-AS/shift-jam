@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b5mdx7f22tnoq"]
+
+[ext_resource type="Script" uid="uid://4hakp3n52y3n" path="res://scripts/pushable_cube.gd" id="1_2pry7"]
+[ext_resource type="SpriteFrames" uid="uid://0w4jvet1kt6i" path="res://assets/sprites/cube/retro_sprite_frames.tres" id="1_ys7s1"]
+[ext_resource type="SpriteFrames" uid="uid://b2rq5fbgautn2" path="res://assets/sprites/cube/modern_sprite_frames.tres" id="2_jv7gi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jh5rk"]
+size = Vector2(16, 16)
+
+[node name="pushable_cube" type="CharacterBody2D" unique_id=796152493]
+script = ExtResource("1_2pry7")
+modern_frames = ExtResource("2_jv7gi")
+retro_frames = ExtResource("1_ys7s1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=566755656]
+shape = SubResource("RectangleShape2D_jh5rk")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1166307023]
+sprite_frames = ExtResource("1_ys7s1")
