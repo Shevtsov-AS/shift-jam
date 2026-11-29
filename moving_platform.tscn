@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://cokqr1c7kcwbt"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_k1b7n"]
-size = Vector2(42, 42)
+[ext_resource type="Script" uid="uid://b0hx55jwpud8v" path="res://scripts/moving_platform.gd" id="1_hrpga"]
+[ext_resource type="TileSet" uid="uid://cyfdwyufnft3r" path="res://assets/tilesets/modern.tres" id="1_q06lf"]
 
-[sub_resource type="Animation" id="Animation_k1b7n"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hrpga"]
+size = Vector2(32, 13)
+
+[sub_resource type="Animation" id="Animation_epbs4"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -18,7 +21,7 @@ tracks/0/keys = {
 "values": [Vector2(0, 0)]
 }
 
-[sub_resource type="Animation" id="Animation_q06lf"]
+[sub_resource type="Animation" id="Animation_ldbue"]
 resource_name = "move"
 length = 5.0
 loop_mode = 1
@@ -32,33 +35,28 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 2.5, 5),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(0, 0), Vector2(200, 0), Vector2(0, 0)]
+"values": [Vector2(0, 0), Vector2(300, 0), Vector2(0, 0)]
 }
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_hrpga"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_f8lbu"]
 _data = {
-&"RESET": SubResource("Animation_k1b7n"),
-&"move": SubResource("Animation_q06lf")
+&"RESET": SubResource("Animation_epbs4"),
+&"move": SubResource("Animation_ldbue")
 }
 
-[node name="MovingPlatform" type="AnimatableBody2D" unique_id=882169353]
+[node name="moving_platform" type="Node2D" unique_id=1285930981]
+script = ExtResource("1_hrpga")
 
-[node name="ColorRect2" type="ColorRect" parent="." unique_id=842910945]
-offset_left = -1.0
-offset_top = -1.0
-offset_right = 41.0
-offset_bottom = 41.0
-color = Color(0, 0, 0, 1)
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=987306090]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=810941469]
-offset_right = 40.0
-offset_bottom = 40.0
-color = Color(0.26044112, 0.7188182, 0.8360364, 1)
+[node name="TileMapLayer" type="TileMapLayer" parent="AnimatableBody2D" unique_id=2139402104]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 6, 0, 0, 0, 0, 0, 1, 0, 255, 255, 0, 0, 8, 0, 0, 0, 0, 0)
+tile_set = ExtResource("1_q06lf")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=608182626]
-position = Vector2(20, 20)
-shape = SubResource("RectangleShape2D_k1b7n")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1728802407]
+position = Vector2(16, -9.5)
+shape = SubResource("RectangleShape2D_hrpga")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1584479791]
-libraries/ = SubResource("AnimationLibrary_hrpga")
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatableBody2D" unique_id=1813983196]
+libraries/ = SubResource("AnimationLibrary_f8lbu")
 autoplay = &"move"

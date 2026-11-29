@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://c7hwywqh5gne7" path="res://scenes/testing/test/retro.tscn" id="4_6k1rr"]
 [ext_resource type="AudioStream" uid="uid://duujsshxjc5hd" path="res://assets/Audio/Chase_Modern.wav" id="5_2au7v"]
 [ext_resource type="AudioStream" uid="uid://b82isup6d2b18" path="res://assets/Audio/Chase_Retro (1).wav" id="6_kwb40"]
+[ext_resource type="PackedScene" uid="uid://dmispptnbmfsg" path="res://moving_platform_big.tscn" id="7_kwb40"]
 
 [node name="Test2" type="Node2D" unique_id=435279264]
 script = ExtResource("1_pol2k")
@@ -22,3 +23,8 @@ stream = ExtResource("5_2au7v")
 
 [node name="RetroMusic" type="AudioStreamPlayer" parent="." unique_id=877111464]
 stream = ExtResource("6_kwb40")
+
+[node name="moving_platform_big" parent="." unique_id=1639403594 instance=ExtResource("7_kwb40")]
+position = Vector2(-317, 138)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1903857238]

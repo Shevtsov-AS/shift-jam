@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://csmy7u67ybe1d"]
+
+[ext_resource type="SpriteFrames" uid="uid://c0hsiri6t8omd" path="res://assets/sprites/vent/modern_sprite_frames.tres" id="1_6wilv"]
+[ext_resource type="Script" uid="uid://bevt1htrdo5xl" path="res://scripts/vent.gd" id="1_hb7ci"]
+
+[node name="vent" type="Node2D" unique_id=1244062128]
+script = ExtResource("1_hb7ci")
+
+[node name="BottomLeft" type="AnimatedSprite2D" parent="." unique_id=1860513726]
+position = Vector2(-8, 8)
+sprite_frames = ExtResource("1_6wilv")
+frame = 3
+
+[node name="BottomRight" type="AnimatedSprite2D" parent="." unique_id=1114734894]
+position = Vector2(8, 8)
+sprite_frames = ExtResource("1_6wilv")
+frame = 2
+
+[node name="TopRight" type="AnimatedSprite2D" parent="." unique_id=1396598999]
+position = Vector2(8, -8)
+sprite_frames = ExtResource("1_6wilv")
+frame = 1
+
+[node name="TopLeft" type="AnimatedSprite2D" parent="." unique_id=1125178637]
+position = Vector2(-8, -8)
+sprite_frames = ExtResource("1_6wilv")

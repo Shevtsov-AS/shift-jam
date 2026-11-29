@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dorye55xieysi"]
+
+[ext_resource type="Script" uid="uid://dlqhekhvohyxj" path="res://scripts/pressure_button_permanent.gd" id="1_476qw"]
+[ext_resource type="SpriteFrames" uid="uid://m1km3dxu3c3b" path="res://assets/sprites/button/retro_sprite_frames.tres" id="2_1wyay"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_edv0t"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xr5dp"]
+size = Vector2(12, 5)
+
+[node name="Pressure_button" type="Node2D" unique_id=1092760239]
+script = ExtResource("1_476qw")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=158527773]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1905881647]
+shape = SubResource("RectangleShape2D_edv0t")
+
+[node name="TopSprite" type="AnimatedSprite2D" parent="." unique_id=593538226]
+position = Vector2(0, -16)
+sprite_frames = ExtResource("2_1wyay")
+
+[node name="BottomSprite" type="AnimatedSprite2D" parent="." unique_id=699759751]
+sprite_frames = ExtResource("2_1wyay")
+frame = 1
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=2084238557]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=987497878]
+position = Vector2(0, -10.5)
+shape = SubResource("RectangleShape2D_xr5dp")
+debug_color = Color(0.8410559, 0.35347822, 0.39673108, 0.41960785)

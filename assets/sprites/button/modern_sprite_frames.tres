@@ -1,0 +1,32 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://brrsgf8falpie"]
+
+[ext_resource type="Texture2D" uid="uid://cg67lt80iv6ih" path="res://assets/tilesets/modern_tileset.png" id="1_pgk0x"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_veddy"]
+atlas = ExtResource("1_pgk0x")
+region = Rect2(144, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3y1a2"]
+atlas = ExtResource("1_pgk0x")
+region = Rect2(144, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fxwv"]
+atlas = ExtResource("1_pgk0x")
+region = Rect2(128, 48, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_veddy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3y1a2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fxwv")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cfh6wy6nifw5e"]
 
 [ext_resource type="PackedScene" uid="uid://e8g45xega0al" path="res://testblock.tscn" id="1_ixhj1"]
-[ext_resource type="PackedScene" uid="uid://cokqr1c7kcwbt" path="res://moving_platform.tscn" id="2_hc4el"]
-[ext_resource type="PackedScene" uid="uid://c0dhf8sy68jg3" path="res://MovingPlatform.tscn" id="3_egux3"]
+[ext_resource type="PackedScene" uid="uid://dmispptnbmfsg" path="res://moving_platform_big.tscn" id="2_hc4el"]
+[ext_resource type="PackedScene" uid="uid://e8g45xega0al" path="res://testblock.tscn" id="3_egux3"]
 
 [node name="Modern" type="Node2D" unique_id=1730955264]
 

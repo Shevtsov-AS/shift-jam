@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://kqswqrtcq4ae"]
+
+[ext_resource type="Script" uid="uid://sc5atcxn6lvr" path="res://scripts/cog.gd" id="1_g7dhg"]
+[ext_resource type="SpriteFrames" uid="uid://b48ywhc8ietjo" path="res://assets/sprites/cog/modern_sprite_frames.tres" id="2_4xrql"]
+
+[node name="cog" type="Node2D" unique_id=1244062128]
+script = ExtResource("1_g7dhg")
+
+[node name="BottomLeft" type="AnimatedSprite2D" parent="." unique_id=1860513726]
+position = Vector2(-8, 8)
+sprite_frames = ExtResource("2_4xrql")
+frame = 3
+
+[node name="BottomRight" type="AnimatedSprite2D" parent="." unique_id=1114734894]
+position = Vector2(8, 8)
+sprite_frames = ExtResource("2_4xrql")
+frame = 2
+
+[node name="TopRight" type="AnimatedSprite2D" parent="." unique_id=1396598999]
+position = Vector2(8, -8)
+sprite_frames = ExtResource("2_4xrql")
+frame = 1
+
+[node name="TopLeft" type="AnimatedSprite2D" parent="." unique_id=1125178637]
+position = Vector2(-8, -8)
+sprite_frames = ExtResource("2_4xrql")

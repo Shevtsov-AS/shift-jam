@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c7r7lr7oinauf"]
+
+[ext_resource type="SpriteFrames" uid="uid://c04m1sbchhjd" path="res://assets/sprites/door/modern_sprite_frames.tres" id="1_rm7ur"]
+[ext_resource type="Script" uid="uid://dx10k1hkdgu8o" path="res://scripts/pressure_door.gd" id="1_vrg1d"]
+
+[node name="PressureDoor" type="Node2D" unique_id=1973258822]
+script = ExtResource("1_vrg1d")
+
+[node name="TopLeft" type="AnimatedSprite2D" parent="." unique_id=1119494168]
+position = Vector2(-8, -8)
+sprite_frames = ExtResource("1_rm7ur")
+
+[node name="TopRight" type="AnimatedSprite2D" parent="." unique_id=1365869545]
+position = Vector2(8, -8)
+sprite_frames = ExtResource("1_rm7ur")
+frame = 1
+
+[node name="BottomRight" type="AnimatedSprite2D" parent="." unique_id=301913958]
+position = Vector2(8, 8)
+sprite_frames = ExtResource("1_rm7ur")
+frame = 2
+
+[node name="BottomLeft" type="AnimatedSprite2D" parent="." unique_id=911713670]
+position = Vector2(-8, 8)
+sprite_frames = ExtResource("1_rm7ur")
+frame = 3

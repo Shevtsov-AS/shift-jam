@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cjlhohihnmll0"]
+
+[ext_resource type="Texture2D" uid="uid://cu3r77dys078s" path="res://assets/tilesets/retro_tileset.png" id="1_bfwbc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_je52f"]
+atlas = ExtResource("1_bfwbc")
+region = Rect2(64, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pf75y"]
+atlas = ExtResource("1_bfwbc")
+region = Rect2(80, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7gilg"]
+atlas = ExtResource("1_bfwbc")
+region = Rect2(80, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5c5ep"]
+atlas = ExtResource("1_bfwbc")
+region = Rect2(64, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tjtcg"]
+atlas = ExtResource("1_bfwbc")
+region = Rect2(96, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6ouu"]
+atlas = ExtResource("1_bfwbc")
+region = Rect2(112, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vtyji"]
+atlas = ExtResource("1_bfwbc")
+region = Rect2(112, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ojtnk"]
+atlas = ExtResource("1_bfwbc")
+region = Rect2(96, 112, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_je52f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pf75y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7gilg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5c5ep")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tjtcg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c6ouu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vtyji")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ojtnk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
