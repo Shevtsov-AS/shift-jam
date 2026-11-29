@@ -17,9 +17,10 @@ func _ready() -> void:
 
 	original_collision_layer = platform.collision_layer
 	original_collision_mask = platform.collision_mask
+	tilemap.set_deferred("collision_enabled", false)
 
 	var world_manager = get_tree().get_first_node_in_group("world_manager")
-
+	
 	if world_manager:
 		set_world_state(world_manager.in_modern)
 
@@ -44,9 +45,6 @@ func set_world_state(in_modern: bool) -> void:
 
 	# CollisionShape2D
 	collision.set_deferred("disabled", not active)
-
-	# TileMapLayer collision
-	tilemap.set_deferred("collision_enabled", active)
 
 	# Animation
 	if active:

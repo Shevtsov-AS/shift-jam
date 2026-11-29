@@ -53,6 +53,7 @@ physics_interpolation_mode = 1
 [node name="TileMapLayer" type="TileMapLayer" parent="AnimatableBody2D" unique_id=4723488]
 tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 6, 0, 0, 0, 0, 0, 1, 0, 255, 255, 0, 0, 7, 0, 0, 0, 0, 0, 2, 0, 255, 255, 0, 0, 8, 0, 0, 0, 0, 0)
 tile_set = ExtResource("1_1fqfa")
+collision_enabled = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1979625619]
 position = Vector2(24, -9.5)
