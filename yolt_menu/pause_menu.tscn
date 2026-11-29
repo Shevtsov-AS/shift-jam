@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://p5glxgnprlo7"]
+
+[ext_resource type="Script" uid="uid://dqsafqbqob3m" path="res://yolt_menu/pause_menu.gd" id="1_pause"]
+[ext_resource type="Script" uid="uid://ducqbux6patr1" path="res://yolt_menu/screen_fit.gd" id="2_fit"]
+[ext_resource type="Script" uid="uid://cliwrq0roh7rd" path="res://yolt_menu/button_hover_focus.gd" id="3_w0gfh"]
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=666034908]
+process_mode = 3
+layer = 50
+script = ExtResource("1_pause")
+
+[node name="Overlay" type="Control" parent="." unique_id=722989087]
+unique_name_in_owner = true
+visible = false
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Shade" type="ColorRect" parent="Overlay" unique_id=1091793678]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.06, 0.1, 0.75)
+
+[node name="Center" type="CenterContainer" parent="Overlay" unique_id=202275096]
+layout_mode = 0
+offset_right = 384.0
+offset_bottom = 216.0
+mouse_filter = 2
+script = ExtResource("2_fit")
+
+[node name="Panel" type="PanelContainer" parent="Overlay/Center" unique_id=441405005]
+custom_minimum_size = Vector2(166, 0)
+layout_mode = 2
+
+[node name="Buttons" type="VBoxContainer" parent="Overlay/Center/Panel" unique_id=2127395850]
+layout_mode = 2
+theme_override_constants/separation = 5
+script = ExtResource("3_w0gfh")
+
+[node name="Title" type="Label" parent="Overlay/Center/Panel/Buttons" unique_id=623137226]
+layout_mode = 2
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="Resume" type="Button" parent="Overlay/Center/Panel/Buttons" unique_id=1020352799]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "Resume"
+
+[node name="Reload" type="Button" parent="Overlay/Center/Panel/Buttons" unique_id=1282731613]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "Reload"
+
+[node name="QuitToMenu" type="Button" parent="Overlay/Center/Panel/Buttons" unique_id=861165225]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "Quit to Menu"
+
+[node name="Status" type="Label" parent="Overlay/Center/Panel/Buttons" unique_id=1786414630]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1

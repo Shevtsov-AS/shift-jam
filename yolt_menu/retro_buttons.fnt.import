@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://b4aln4ksn32xu"
+path="res://.godot/imported/retro_buttons.fnt-98f88c661c44f76c783f9432d9372088.fontdata"
+
+[deps]
+
+source_file="res://yolt_menu/retro_buttons.fnt"
+dest_files=["res://.godot/imported/retro_buttons.fnt-98f88c661c44f76c783f9432d9372088.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://okk52fa2etq2"
+path="res://.godot/imported/retro_labels.fnt-5cf6a244445116d77cbc9013b04c709c.fontdata"
+
+[deps]
+
+source_file="res://yolt_menu/retro_labels.fnt"
+dest_files=["res://.godot/imported/retro_labels.fnt-5cf6a244445116d77cbc9013b04c709c.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

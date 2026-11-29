@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="shift"
-run/main_scene="uid://b2g1xciiajgvq"
+run/main_scene="uid://cmbgsxtv18shh"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

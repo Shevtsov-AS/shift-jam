@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://dgl7b2udexhiw"
+path="res://.godot/imported/modern_buttons.fnt-ae985a7e3431ef9f402fed90d79cc9e3.fontdata"
+
+[deps]
+
+source_file="res://yolt_menu/modern_buttons.fnt"
+dest_files=["res://.godot/imported/modern_buttons.fnt-ae985a7e3431ef9f402fed90d79cc9e3.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

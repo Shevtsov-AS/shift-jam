@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://cvrvngq8dgyt5"]
 
 [ext_resource type="Script" uid="uid://dtc0jbymjqfo2" path="res://scripts/shift_worlds.gd" id="1_bdrc6"]
+[ext_resource type="PackedScene" uid="uid://p5glxgnprlo7" path="res://yolt_menu/pause_menu.tscn" id="2_l3m3i"]
 [ext_resource type="TileSet" uid="uid://cyfdwyufnft3r" path="res://assets/tilesets/modern.tres" id="2_tcjhx"]
 [ext_resource type="TileSet" uid="uid://cf8kwhh5qs67e" path="res://assets/tilesets/retro.tres" id="3_l3m3i"]
 [ext_resource type="AudioStream" uid="uid://duujsshxjc5hd" path="res://assets/Audio/Chase_Modern.wav" id="4_isehd"]
@@ -10,6 +11,8 @@
 
 [node name="Cool_Prototype" type="Node2D" unique_id=952771912]
 script = ExtResource("1_bdrc6")
+
+[node name="PauseMenu" parent="." unique_id=666034908 instance=ExtResource("2_l3m3i")]
 
 [node name="Modern" type="Node2D" parent="." unique_id=1044333961]
 

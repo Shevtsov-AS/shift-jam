@@ -1,0 +1,248 @@
+[gd_scene format=3 uid="uid://cmbgsxtv18shh"]
+
+[ext_resource type="Script" uid="uid://fyl1ce0wm665" path="res://yolt_menu/main_menu.gd" id="1_menu"]
+[ext_resource type="Script" uid="uid://ducqbux6patr1" path="res://yolt_menu/screen_fit.gd" id="2_fit"]
+[ext_resource type="PackedScene" uid="uid://kcs3khc36h42" path="res://scenes/testing/some_level.tscn" id="2_vbb1y"]
+[ext_resource type="PackedScene" uid="uid://cvrvngq8dgyt5" path="res://scenes/testing/cool_prototype.tscn" id="3_8sxjg"]
+[ext_resource type="AudioStream" uid="uid://duujsshxjc5hd" path="res://assets/Audio/Chase_Modern.wav" id="5_53tya"]
+[ext_resource type="Script" uid="uid://cliwrq0roh7rd" path="res://yolt_menu/button_hover_focus.gd" id="5_algvw"]
+[ext_resource type="AudioStream" uid="uid://b82isup6d2b18" path="res://assets/Audio/Chase_Retro (1).wav" id="6_algvw"]
+
+[node name="MainMenu" type="Control" unique_id=2057460147]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+levels = Array[PackedScene]([ExtResource("2_vbb1y"), ExtResource("3_8sxjg")])
+
+[node name="Base" type="ColorRect" parent="." unique_id=104074365]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.063, 0.11, 0.153, 1)
+
+[node name="Screen" type="Control" parent="." unique_id=1938999316]
+anchors_preset = 0
+offset_right = 384.0
+offset_bottom = 216.0
+mouse_filter = 2
+script = ExtResource("2_fit")
+
+[node name="Factory" type="TextureRect" parent="Screen" unique_id=75564243]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SafeArea" type="MarginContainer" parent="Screen" unique_id=968311591]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 12
+script = ExtResource("5_algvw")
+
+[node name="Stack" type="VBoxContainer" parent="Screen/SafeArea" unique_id=828112252]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Logo" type="Control" parent="Screen/SafeArea/Stack" unique_id=289539551]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(184, 42)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Body" type="HBoxContainer" parent="Screen/SafeArea/Stack" unique_id=502188714]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="MainPanel" type="PanelContainer" parent="Screen/SafeArea/Stack/Body" unique_id=1989615461]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(152, 0)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="MainButtons" type="VBoxContainer" parent="Screen/SafeArea/Stack/Body/MainPanel" unique_id=1675227491]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="NewGame" type="Button" parent="Screen/SafeArea/Stack/Body/MainPanel/MainButtons" unique_id=790863017]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "New Game"
+alignment = 0
+
+[node name="SelectLevel" type="Button" parent="Screen/SafeArea/Stack/Body/MainPanel/MainButtons" unique_id=736075969]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "Level Select"
+alignment = 0
+
+[node name="OpenSettings" type="Button" parent="Screen/SafeArea/Stack/Body/MainPanel/MainButtons" unique_id=891656416]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "Settings"
+alignment = 0
+
+[node name="Exit" type="Button" parent="Screen/SafeArea/Stack/Body/MainPanel/MainButtons" unique_id=518287936]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "Quit"
+alignment = 0
+
+[node name="LevelsPanel" type="PanelContainer" parent="Screen/SafeArea/Stack/Body" unique_id=2091103155]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(210, 126)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Column" type="VBoxContainer" parent="Screen/SafeArea/Stack/Body/LevelsPanel" unique_id=979681140]
+layout_mode = 2
+
+[node name="LevelsTitle" type="Label" parent="Screen/SafeArea/Stack/Body/LevelsPanel/Column" unique_id=1410785478]
+layout_mode = 2
+theme_type_variation = &"MenuHeading"
+text = "Level Select"
+
+[node name="LevelScroll" type="ScrollContainer" parent="Screen/SafeArea/Stack/Body/LevelsPanel/Column" unique_id=1767564111]
+custom_minimum_size = Vector2(0, 58)
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+
+[node name="LevelGrid" type="GridContainer" parent="Screen/SafeArea/Stack/Body/LevelsPanel/Column/LevelScroll" unique_id=1463815951]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 4
+
+[node name="NoLevels" type="Label" parent="Screen/SafeArea/Stack/Body/LevelsPanel/Column" unique_id=916959671]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "No levels available."
+
+[node name="BackFromLevels" type="Button" parent="Screen/SafeArea/Stack/Body/LevelsPanel/Column" unique_id=746348735]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 20)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Back"
+
+[node name="SettingsPanel" type="PanelContainer" parent="Screen/SafeArea/Stack/Body" unique_id=1452224036]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(274, 127)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Column" type="VBoxContainer" parent="Screen/SafeArea/Stack/Body/SettingsPanel" unique_id=533565594]
+layout_mode = 2
+
+[node name="SettingsTitle" type="Label" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column" unique_id=1818979160]
+layout_mode = 2
+theme_type_variation = &"MenuHeading"
+text = "Settings"
+
+[node name="Columns" type="HBoxContainer" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column" unique_id=863955959]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="AudioColumn" type="VBoxContainer" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns" unique_id=1617360497]
+custom_minimum_size = Vector2(97, 0)
+layout_mode = 2
+
+[node name="MusicRow" type="HBoxContainer" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/AudioColumn" unique_id=227847282]
+layout_mode = 2
+
+[node name="MusicLabel" type="Label" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/AudioColumn/MusicRow" unique_id=1941657938]
+layout_mode = 2
+text = "Music Volume"
+
+[node name="Percent" type="Label" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/AudioColumn/MusicRow" unique_id=1102798734]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "80%"
+horizontal_alignment = 2
+
+[node name="MusicVolume" type="HSlider" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/AudioColumn" unique_id=489675936]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+value = 80.0
+
+[node name="Spacer" type="Control" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/AudioColumn" unique_id=2132896297]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="BackFromSettings" type="Button" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/AudioColumn" unique_id=456398970]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 20)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Back"
+
+[node name="ControlsColumn" type="VBoxContainer" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns" unique_id=294589771]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ControlsTitle" type="Label" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/ControlsColumn" unique_id=951907778]
+layout_mode = 2
+text = "Controls"
+
+[node name="ControlsScroll" type="ScrollContainer" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/ControlsColumn" unique_id=233660197]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 2
+follow_focus = true
+horizontal_scroll_mode = 0
+
+[node name="ControlsList" type="VBoxContainer" parent="Screen/SafeArea/Stack/Body/SettingsPanel/Column/Columns/ControlsColumn/ControlsScroll" unique_id=718936955]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 1
+
+[node name="Status" type="Label" parent="Screen/SafeArea/Stack" unique_id=653303609]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+horizontal_alignment = 2
+text_overrun_behavior = 3
+
+[node name="ModernMusic" type="AudioStreamPlayer" parent="." unique_id=1215091714]
+stream = ExtResource("5_53tya")
+
+[node name="RetroMusic" type="AudioStreamPlayer" parent="." unique_id=974651986]
+stream = ExtResource("6_algvw")
