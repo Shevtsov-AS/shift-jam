@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://0w4jvet1kt6i"]
+
+[ext_resource type="Texture2D" uid="uid://cu3r77dys078s" path="res://assets/tilesets/retro_tileset.png" id="1_f6vcy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2pry7"]
+atlas = ExtResource("1_f6vcy")
+region = Rect2(96, 16, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2pry7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

@@ -8,12 +8,11 @@ extends Node2D
 @onready var player = get_tree().get_first_node_in_group("player")
 
 var in_modern = true
-var modern_time := 0.0
-var retro_time := 0.0
-
 
 func _ready():
 	update_worlds()
+	modern_music.play()
+	retro_music.play()
 
 
 func _enter_tree():
@@ -40,11 +39,14 @@ func update_worlds():
 
 	modern.process_mode = Node.PROCESS_MODE_INHERIT if in_modern else Node.PROCESS_MODE_DISABLED
 	retro.process_mode = Node.PROCESS_MODE_DISABLED if in_modern else Node.PROCESS_MODE_INHERIT
-	if in_modern:
-		retro_time = retro_music.get_playback_position()
-		retro_music.stop()
-		modern_music.play(modern_time)
-	else:
-		modern_time = modern_music.get_playback_position()
-		modern_music.stop()
-		retro_music.play(retro_time)
+	
+	$Modern/Modern_foreground.enabled = in_modern
+	$Modern/Modern_background.enabled = in_modern
+	$Retro/Retro_foreground.enabled = not in_modern
+	$Retro/Retro_background.enabled = not in_modern
+
+	player.set_world_visuals(in_modern)
+	get_tree().call_group(&"era_visuals", &"set_world_visuals", in_modern)
+	
+	modern_music.volume_db = 0.0 if in_modern else -INF
+	retro_music.volume_db = -INF if in_modern else 0.0

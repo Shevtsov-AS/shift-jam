@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var speed: float = 100.0
-@export var jump_speed: float = 350.0
+@export var jump_speed: float = 250.0
 @export var gravity: float = 980.0
 
 @export var unstuck_step: float = 4.0
@@ -12,6 +12,24 @@ extends CharacterBody2D
 @onready var start_position: Vector2 = global_position
 @onready var world_manager = get_tree().get_first_node_in_group("world_manager")
 @onready var start_world = world_manager.in_modern
+
+@export var modern_frames: SpriteFrames
+@export var retro_frames: SpriteFrames
+
+@onready var world_sprite: AnimatedSprite2D = $AnimatedSprite2D
+
+func set_world_visuals(in_modern: bool) -> void:
+	var next_frames := modern_frames if in_modern else retro_frames
+	if next_frames == null or world_sprite.sprite_frames == next_frames:
+		return
+
+	var current_animation := world_sprite.animation
+	world_sprite.sprite_frames = next_frames
+
+	if next_frames.has_animation(current_animation):
+		world_sprite.play(current_animation)
+	else:
+		world_sprite.play(&"idle")
 
 
 func _ready():
@@ -28,7 +46,20 @@ func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
 	velocity.x = direction * speed
 
+	var push_direction := signf(velocity.x)
+	var is_pushing_cube := false
 	move_and_slide()
+
+	if push_direction != 0.0:
+		for index in range(get_slide_collision_count()):
+			var hit := get_slide_collision(index)
+			var cube := hit.get_collider() as PushCube
+
+			if cube != null and hit.get_normal().x * push_direction < -0.7:
+				cube.push(push_direction, delta)
+				is_pushing_cube = true
+				break
+
 	if direction != 0.0:
 		sprite.flip_h = direction < 0.0
 
@@ -37,13 +68,13 @@ func _physics_process(delta: float) -> void:
 			sprite.play("jump")
 		else:
 			sprite.play("fall")
-	elif not is_zero_approx(velocity.x):
+	elif is_pushing_cube or not is_zero_approx(velocity.x):
 		sprite.play("run")
 	else:
 		sprite.play("idle")
+
 	if global_position.y > 1000:
 		respawn()
-
 
 # Check if player is stuck inside an object
 func check_if_stuck():
