@@ -295,7 +295,10 @@ func _populate_controls() -> void:
 		var caption := String(action)
 		if index < gameplay_labels.size() and not gameplay_labels[index].is_empty():
 			caption = gameplay_labels[index]
-		_add_control_row(caption, _binding_text(action))
+		var keys := _binding_text(action)
+		if action == &"switch_world" or caption == "Change Generation":
+			keys = OS.get_keycode_string(KEY_SHIFT)
+		_add_control_row(caption, keys)
 
 
 func _binding_text(action: StringName) -> String:
