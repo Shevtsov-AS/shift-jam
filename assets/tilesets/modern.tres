@@ -130,13 +130,13 @@ texture = ExtResource("1_x3pi6")
 6:9/0 = 0
 7:9/0 = 0
 8:9/0 = 0
-8:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, -8, 8, -1.0609417)
+8:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, -8, 8, 0)
 9:9/0 = 0
-9:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, -0.83758545, 8, 7.1474)
+9:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, 0, 8, 8)
 10:9/0 = 0
-10:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, 6.868203, 8, -0.7259073)
+10:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, 8, 8, 0)
 11:9/0 = 0
-11:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, -1.2859898, 8, -8)
+11:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, 0, 8, -8)
 9:0/0 = 0
 9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -7.122406, -8, -7.0234833, -8, -8, 8, -8)
 
