@@ -7,7 +7,7 @@ extends Control
 	&"move_left", &"move_right", &"jump", &"switch_world", &"ui_cancel"
 ]
 @export var gameplay_labels := PackedStringArray([
-	"Move Left", "Move Right", "Jump", "Change Generation", "Pause"
+	"Move Left", "Move Right", "Jump", "Shift Dimension", "Pause"
 ])
 ## Existing actions that also listen for Left, Right, and Up, in that order.
 @export var arrow_actions: Array[StringName] = [&"move_left", &"move_right", &"jump"]
@@ -296,7 +296,7 @@ func _populate_controls() -> void:
 		if index < gameplay_labels.size() and not gameplay_labels[index].is_empty():
 			caption = gameplay_labels[index]
 		var keys := _binding_text(action)
-		if action == &"switch_world" or caption == "Change Generation":
+		if action == &"switch_world" or caption == "Shift Dimension":
 			keys = OS.get_keycode_string(KEY_SHIFT)
 		_add_control_row(caption, keys)
 
