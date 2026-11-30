@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bbrcxl3ktk3fc"]
+
+[ext_resource type="Script" uid="uid://c20f2torl6jds" path="res://scripts/open_door.gd" id="1_exr6a"]
+[ext_resource type="SpriteFrames" uid="uid://c04m1sbchhjd" path="res://assets/sprites/door/modern_sprite_frames.tres" id="2_gwka1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_exr6a"]
+size = Vector2(20, 25)
+
+[node name="OpenDoor" type="Node2D" unique_id=1973258822]
+script = ExtResource("1_exr6a")
+
+[node name="TopLeft" type="AnimatedSprite2D" parent="." unique_id=1119494168]
+position = Vector2(-8, -8)
+sprite_frames = ExtResource("2_gwka1")
+frame = 12
+
+[node name="TopRight" type="AnimatedSprite2D" parent="." unique_id=1365869545]
+position = Vector2(8, -8)
+sprite_frames = ExtResource("2_gwka1")
+frame = 13
+
+[node name="BottomRight" type="AnimatedSprite2D" parent="." unique_id=301913958]
+position = Vector2(8, 8)
+sprite_frames = ExtResource("2_gwka1")
+frame = 14
+
+[node name="BottomLeft" type="AnimatedSprite2D" parent="." unique_id=911713670]
+position = Vector2(-8, 8)
+sprite_frames = ExtResource("2_gwka1")
+frame = 15
+
+[node name="ExitArea" type="Area2D" parent="." unique_id=1060223975]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitArea" unique_id=1478606832]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_exr6a")

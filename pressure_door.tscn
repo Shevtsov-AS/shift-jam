@@ -3,6 +3,9 @@
 [ext_resource type="SpriteFrames" uid="uid://c04m1sbchhjd" path="res://assets/sprites/door/modern_sprite_frames.tres" id="1_rm7ur"]
 [ext_resource type="Script" uid="uid://dx10k1hkdgu8o" path="res://scripts/pressure_door.gd" id="1_vrg1d"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xr5dp"]
+size = Vector2(20, 25)
+
 [node name="PressureDoor" type="Node2D" unique_id=1973258822]
 script = ExtResource("1_vrg1d")
 
@@ -24,3 +27,9 @@ frame = 2
 position = Vector2(-8, 8)
 sprite_frames = ExtResource("1_rm7ur")
 frame = 3
+
+[node name="ExitArea" type="Area2D" parent="." unique_id=2075912215]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitArea" unique_id=1120010910]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_xr5dp")

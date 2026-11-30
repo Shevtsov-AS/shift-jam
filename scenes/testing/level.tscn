@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dapg55w03yd4s"]
+
+[ext_resource type="PackedScene" uid="uid://6unx5q0h2n70" path="res://scenes/level_template.tscn" id="1_4v0pb"]
+[ext_resource type="PackedScene" uid="uid://bbrcxl3ktk3fc" path="res://open_door.tscn" id="2_20gqw"]
+
+[node name="Level" unique_id=2142106814 instance=ExtResource("1_4v0pb")]
+
+[node name="OpenDoor" parent="." index="7" unique_id=1973258822 instance=ExtResource("2_20gqw")]
+position = Vector2(181, 0)

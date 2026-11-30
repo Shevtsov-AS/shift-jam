@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://csmy7u67ybe1d" path="res://vent.tscn" id="6_eoqmm"]
 [ext_resource type="PackedScene" uid="uid://kqswqrtcq4ae" path="res://cog.tscn" id="7_5m65l"]
 [ext_resource type="PackedScene" uid="uid://drh0ag2iajvf4" path="res://conveyor_belt.tscn" id="8_rca7u"]
+[ext_resource type="PackedScene" uid="uid://bbrcxl3ktk3fc" path="res://open_door.tscn" id="9_76ji2"]
 
 [node name="Level" unique_id=2142106814 instance=ExtResource("1_ptr1w")]
 
@@ -23,15 +24,15 @@ position = Vector2(144, -16)
 [node name="cog" parent="." index="5" unique_id=1507974624 instance=ExtResource("7_5m65l")]
 position = Vector2(96, -32)
 
-[node name="Pressure_button" parent="." index="8" unique_id=685977144 instance=ExtResource("2_khwhi")]
-position = Vector2(88, 24)
-
-[node name="Pressure_button2" parent="." index="9" unique_id=1092760239 instance=ExtResource("2_khwhi")]
-position = Vector2(232, 22)
-
-[node name="PressureDoor" parent="." index="10" unique_id=1973258822 node_paths=PackedStringArray("button") instance=ExtResource("5_4oo5p")]
+[node name="PressureDoor" parent="." index="7" unique_id=1973258822 node_paths=PackedStringArray("button") instance=ExtResource("5_4oo5p")]
 position = Vector2(208, 0)
 button = NodePath("../Pressure_button")
+
+[node name="Pressure_button" parent="." index="9" unique_id=685977144 instance=ExtResource("2_khwhi")]
+position = Vector2(88, 24)
+
+[node name="Pressure_button2" parent="." index="10" unique_id=1092760239 instance=ExtResource("2_khwhi")]
+position = Vector2(232, 22)
 
 [node name="pushable_cube" parent="." index="11" unique_id=796152493 instance=ExtResource("3_m7k62")]
 position = Vector2(-69, -22)
@@ -45,3 +46,6 @@ position = Vector2(123, 15)
 [node name="ConveyorBelt2" parent="." index="15" unique_id=935262575 node_paths=PackedStringArray("button") instance=ExtResource("8_rca7u")]
 position = Vector2(171, 15)
 button = NodePath("../Pressure_button2")
+
+[node name="OpenDoor" parent="." index="16" unique_id=1789650919 instance=ExtResource("9_76ji2")]
+position = Vector2(175, -108)
