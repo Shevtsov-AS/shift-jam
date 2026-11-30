@@ -9,7 +9,7 @@ size = Vector2(16, 16)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xr5dp"]
 size = Vector2(12, 5)
 
-[node name="Pressure_button" type="Node2D" unique_id=1092760239]
+[node name="Pressure_button_permanent" type="Node2D" unique_id=1092760239]
 script = ExtResource("1_476qw")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=158527773]

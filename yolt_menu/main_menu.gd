@@ -1,7 +1,9 @@
 extends Control
 
-## Slot 0 is the first level. All assigned slots appear in the level picker.
-@export var levels: Array[PackedScene] = []
+## Slot 0 is the first level. All assigned slots appear in the level picker. 
+var levels: Array[PackedScene]:
+	get:
+		return LevelManager.levels
 ## Match these names with Project Settings > Input Map.
 @export var gameplay_actions: Array[StringName] = [
 	&"move_left", &"move_right", &"jump", &"switch_world", &"ui_cancel"
@@ -68,6 +70,8 @@ const RETRO := {
 @onready var music_modern: AudioStreamPlayer = $ModernMusic
 @onready var music_retro: AudioStreamPlayer = $RetroMusic
 
+@export var main_menu_scene: PackedScene
+
 var _retro := false
 var _settings := ConfigFile.new()
 var _save_timer: Timer
@@ -77,6 +81,7 @@ var _first_level_button: Button
 
 
 func _ready() -> void:
+	add_to_group(&"main_menu")
 	logo.draw.connect(_draw_logo)
 	new_game.pressed.connect(_launch_level.bind(0))
 	select_level.pressed.connect(_show_levels)

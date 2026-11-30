@@ -13,7 +13,11 @@ config_version=5
 config/name="shift"
 run/main_scene="uid://cmbgsxtv18shh"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://dvs04ipu6nvtc"
+
+[autoload]
+
+LevelManager="*uid://b3d1oah3g2cv"
 
 [display]
 
