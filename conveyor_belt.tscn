@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://drh0ag2iajvf4"]
+
+[ext_resource type="Script" uid="uid://cc3x805wf2ujs" path="res://scripts/conveyor_belt.gd" id="1_r4k1w"]
+[ext_resource type="SpriteFrames" uid="uid://co3ebcvg4a85s" path="res://assets/sprites/conveyor/modern_sprite_frames.tres" id="2_0ig0k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_edv0t"]
+size = Vector2(48, 16)
+
+[node name="ConveyorBelt" type="StaticBody2D" unique_id=1214805380]
+script = ExtResource("1_r4k1w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=945891577]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_edv0t")
+
+[node name="Left" type="AnimatedSprite2D" parent="." unique_id=800634378]
+position = Vector2(-16, -8)
+sprite_frames = ExtResource("2_0ig0k")
+
+[node name="Middle" type="AnimatedSprite2D" parent="." unique_id=1387896212]
+position = Vector2(0, -8)
+sprite_frames = ExtResource("2_0ig0k")
+frame = 1
+
+[node name="Right" type="AnimatedSprite2D" parent="." unique_id=1919329159]
+position = Vector2(16, -8)
+sprite_frames = ExtResource("2_0ig0k")
+frame = 2
