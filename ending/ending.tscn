@@ -1,0 +1,56 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://ending/ending.gd" id="1_ending"]
+[ext_resource type="Texture2D" path="res://ending/ending_modern.png" id="2_art"]
+[ext_resource type="FontFile" path="res://ending/fonts/modern_buttons.fnt" id="3_font"]
+
+[node name="Ending" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture_filter = 1
+script = ExtResource("1_ending")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.063, 0.11, 0.153, 1)
+
+[node name="Screen" type="Control" parent="."]
+layout_mode = 0
+offset_right = 384.0
+offset_bottom = 216.0
+mouse_filter = 2
+
+[node name="Artwork" type="TextureRect" parent="Screen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_art")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Message" type="Label" parent="Screen"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 72.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.671, 0.824, 0.8, 1)
+theme_override_constants/line_spacing = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "Thank you
+for playing!"

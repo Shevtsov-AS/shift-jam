@@ -2,8 +2,6 @@
 
 [ext_resource type="Script" uid="uid://fyl1ce0wm665" path="res://yolt_menu/main_menu.gd" id="1_menu"]
 [ext_resource type="Script" uid="uid://ducqbux6patr1" path="res://yolt_menu/screen_fit.gd" id="2_fit"]
-[ext_resource type="PackedScene" uid="uid://kcs3khc36h42" path="res://scenes/testing/some_level.tscn" id="2_vbb1y"]
-[ext_resource type="PackedScene" uid="uid://cvrvngq8dgyt5" path="res://scenes/testing/cool_prototype.tscn" id="3_8sxjg"]
 [ext_resource type="AudioStream" uid="uid://duujsshxjc5hd" path="res://assets/Audio/Chase_Modern.wav" id="5_53tya"]
 [ext_resource type="Script" uid="uid://cliwrq0roh7rd" path="res://yolt_menu/button_hover_focus.gd" id="5_algvw"]
 [ext_resource type="AudioStream" uid="uid://b82isup6d2b18" path="res://assets/Audio/Chase_Retro (1).wav" id="6_algvw"]
@@ -17,7 +15,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_menu")
-levels = Array[PackedScene]([ExtResource("2_vbb1y"), ExtResource("3_8sxjg")])
 
 [node name="Base" type="ColorRect" parent="." unique_id=104074365]
 layout_mode = 1

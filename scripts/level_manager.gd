@@ -1,6 +1,8 @@
 
 extends Node
 
+const ENDING_SCENE := preload("res://ending/ending.tscn")
+
 @export_group("Level Configuration")
 @export var levels: Array[PackedScene] = []
 
@@ -52,7 +54,7 @@ func load_next_level() -> void:
 	var next_index := current_index + 1
 
 	if next_index >= levels.size():
-		return_to_main_menu()
+		_change_scene(ENDING_SCENE)
 		return
 
 	load_level(next_index)
