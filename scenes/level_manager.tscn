@@ -9,8 +9,13 @@
 [ext_resource type="PackedScene" uid="uid://d2sgbap7v2jrp" path="res://scenes/levels/level3.tscn" id="4_kfnik"]
 [ext_resource type="PackedScene" uid="uid://bwrl8vne2t7v6" path="res://scenes/levels_maybe/level03.tscn" id="4_l4ie8"]
 [ext_resource type="PackedScene" uid="uid://cc25m6lbsdli2" path="res://scenes/levels/level4.tscn" id="5_dpnu2"]
+[ext_resource type="PackedScene" uid="uid://bvm5hayvy4dy" path="res://scenes/levels/level8.tscn" id="9_704g2"]
+[ext_resource type="PackedScene" uid="uid://dn1euklufx6v3" path="res://scenes/levels/level9.tscn" id="10_l4ie8"]
+[ext_resource type="PackedScene" uid="uid://kesgsws8q4n" path="res://scenes/levels/level10.tscn" id="11_s3v2u"]
+[ext_resource type="PackedScene" uid="uid://cfla0shsxr2np" path="res://scenes/levels/level11.tscn" id="12_h03sj"]
+[ext_resource type="PackedScene" uid="uid://bgr7d2t13cjed" path="res://scenes/levels/level12.tscn" id="13_2t3te"]
 
 [node name="LevelManager" type="Node" unique_id=1751394212]
 script = ExtResource("1_06fa7")
-levels = Array[PackedScene]([ExtResource("2_cow7c"), ExtResource("3_704g2"), ExtResource("4_l4ie8"), ExtResource("2_2yrkd"), ExtResource("3_kfnik"), ExtResource("4_kfnik"), ExtResource("5_dpnu2")])
+levels = Array[PackedScene]([ExtResource("2_cow7c"), ExtResource("3_704g2"), ExtResource("4_l4ie8"), ExtResource("2_2yrkd"), ExtResource("3_kfnik"), ExtResource("4_kfnik"), ExtResource("5_dpnu2"), ExtResource("9_704g2"), ExtResource("10_l4ie8"), ExtResource("11_s3v2u"), ExtResource("12_h03sj"), ExtResource("13_2t3te")])
 main_menu_scene = ExtResource("4_dpnu2")
